@@ -1,9 +1,15 @@
-*Note: this repository is provided **as-is** and the code is not being actively
-developed. If you wish to improve it, that's greatly appreciated: please make
-the changes and submit a pull request, I'll gladly merge it or help you out
-with finishing it. However, please do not expect any kind of support, including
-implementation of feature requests or fixes. If you're not a developer and/or
-willing to get your hands dirty, this tool is probably not for you.*
+
+# diff-pdf
+
+diff-pdf is a tool for visually comparing two PDFs, both from the command line and through a graphical interface.
+
+> [!TIP]
+>
+> #### Support development
+>
+> If you find diff-pdf useful, or if your business relies on it, please consider sponsoring its development through [GitHub Sponsors](https://github.com/sponsors/vslavik) or [Patreon](https://www.patreon.com/vslavik).
+>
+> Sponsorship helps fund continued maintenance and development. Higher sponsorship tiers offer priority handling of issues and pull requests, as well as direct support, bug fixes and custom development.
 
 [![Build](https://github.com/vslavik/diff-pdf/actions/workflows/build.yml/badge.svg)](https://github.com/vslavik/diff-pdf/actions/workflows/build.yml)
 
@@ -11,7 +17,7 @@ willing to get your hands dirty, this tool is probably not for you.*
 
 diff-pdf is a tool for visually comparing two PDFs.
 
-It takes two PDF files as arguments. By default, its only output is its return
+diff-pdf takes two PDF files as arguments. By default, its only output is its return
 code, which is 0 if there are no differences and 1 if the two PDFs differ. If
 given the `--output-diff` option, it produces a PDF file with visually
 highlighted differences:
