@@ -1222,7 +1222,13 @@ int main(int argc, char *argv[])
     {
         wxGetApp().SetData(parser.GetParam(0), doc1,
                            parser.GetParam(1), doc2);
-        retval = wxEntry(argc, argv);
+
+        if ( !wxTheApp->CallOnInit() ) {
+            retval = -1;
+        } else {
+            retval = wxTheApp->OnRun();
+            wxTheApp->OnExit();
+        }
     }
     else
     {
